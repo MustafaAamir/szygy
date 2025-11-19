@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" />
+    <title>Ball Battle Physics</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              cat: {
+                base: '#1e1e2e',
+                mantle: '#181825',
+                crust: '#11111b',
+                text: '#cdd6f4',
+                subtext0: '#a6adc8',
+                subtext1: '#bac2de',
+                surface0: '#313244',
+                surface1: '#45475a',
+                overlay0: '#6c7086',
+                blue: '#89b4fa',
+                lavender: '#b4befe',
+                sapphire: '#74c7ec',
+                sky: '#89dceb',
+                teal: '#94e2d5',
+                green: '#a6e3a1',
+                yellow: '#f9e2af',
+                peach: '#f5a97f',
+                maroon: '#eba0ac',
+                red: '#f38ba8',
+                mauve: '#cba6f7',
+                pink: '#f5c2e7',
+                flamingo: '#f2cdcd',
+                rosewater: '#f5e0dc',
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'system-ui', 'sans-serif'],
+              mono: ['JetBrains Mono', 'monospace'],
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #1e1e2e;
+        color: #cdd6f4;
+        overflow: hidden;
+        touch-action: none;
+      }
+      canvas {
+        touch-action: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "tone": "https://aistudiocdn.com/tone@^15.1.22",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "matter-js": "https://aistudiocdn.com/matter-js@^0.20.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
